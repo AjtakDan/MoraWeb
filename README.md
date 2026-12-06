@@ -2,6 +2,8 @@
 
 An independent experiment in **AI-assisted web development**, **prompt engineering**, and agent-based software development. Five Czech-language websites apply the same workflow to different design and interaction problems.
 
+[**Open the live portfolio →**](https://ajtakdan.github.io/MoraWeb/)
+
 ![MoraWeb and four fictional business websites, shown through real project captures](docs/banner.jpg)
 
 ## Explore the websites
