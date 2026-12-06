@@ -1,0 +1,1 @@
+{"name":"moraweb-studio","private":true,"type":"module","scripts":{"start":"npm run build && npm run preview","build":"node scripts/build.mjs","preview":"node scripts/preview.mjs"}}

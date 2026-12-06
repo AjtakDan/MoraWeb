@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lume Basso — ukázkový web italské restaurace | MoraWeb</title>
+  <meta name="description" content="Demonstrační web italské restaurace Lume Basso od MoraWeb. Prohlédněte si jídelní lístek, speciality a ukázku rezervace.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#11161e">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Lume Basso">
+  <meta property="og:title" content="Lume Basso — ukázkový web italské restaurace | MoraWeb">
+  <meta property="og:description" content="Demonstrační web italské restaurace Lume Basso od MoraWeb. Prohlédněte si jídelní lístek, speciality a ukázku rezervace.">
+  <meta property="og:image" content="<!-- SHARE_IMAGE -->">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ilustrační pohled shora na večerní stůl s těstovinami">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/gloock.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body id="nahoru" tabindex="-1">
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <div class="brand">
+        <a class="wordmark" href="#nahoru">Lume Basso</a>
+        <p>Demonstrační projekt<span class="demo-credit"> MoraWeb</span>
+          <a class="portfolio-return" data-portfolio-return hidden href="../../#lume-basso">← Zpět do portfolia MoraWeb</a>
+        </p>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        Menu webu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+        <a href="#menu">Menu</a>
+        <a href="#kuchyne">Kuchyně</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#navsteva">Návštěva</a>
+        <a class="button button-outline" href="#navsteva" data-booking>Vyzkoušet rezervaci</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah" tabindex="-1">
+    <section class="hero" aria-labelledby="uvod">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="hero-label">Severní Itálie u brněnského stolu</p>
+          <h1 id="uvod">Lume Basso</h1>
+          <p class="hero-description">Čerstvé těstoviny, zelenina nad uhlíky a krátký lístek, který se mění se sezónou.</p>
+          <div class="hero-actions">
+            <a class="button" href="#menu">Prohlédnout menu <span class="arrow" aria-hidden="true">↓</span></a>
+            <a class="inline-link" href="#navsteva" data-booking>Vyzkoušet rezervaci</a>
+          </div>
+        </div>
+      </div>
+      <!-- HERO -->
+    </section>
+
+    <section class="menu-section section-space" aria-labelledby="menu">
+      <div class="shell">
+        <div class="menu-heading">
+          <h2 id="menu" tabindex="-1">Jídelní lístek</h2>
+          <p>Začněte něčím doprostřed stolu, pokračujte těstovinami nebo jídlem od ohně. Na závěr je místo na dezert.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Kategorie jídelního lístku" hidden>
+          <!-- FILTERS -->
+        </div>
+        <p class="sr-only" id="menu-status" role="status" aria-atomic="true"></p>
+        <div class="menu-categories" id="menu-categories">
+          <!-- MENU_GROUPS -->
+        </div>
+        <p class="caption menu-note">Lístek a ceny jsou součástí demonstračního konceptu.</p>
+      </div>
+    </section>
+
+    <section class="specialties section-space" aria-labelledby="speciality">
+      <div class="shell">
+        <div class="specialties-header">
+          <h2 id="speciality">Co si dát k&nbsp;večeři</h2>
+          <a class="inline-link" href="#menu" id="whole-menu">Celý jídelní lístek <span class="arrow" aria-hidden="true">↑</span></a>
+        </div>
+        <ul class="specialties-grid" role="list">
+          <!-- SPECIALTIES -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="shell kitchen" id="kuchyne" tabindex="-1" aria-labelledby="kuchyne-nadpis">
+      <div class="kitchen-copy">
+        <h2 id="kuchyne-nadpis">Těstoviny ráno.<br>Uhlíky večer.</h2>
+        <p>Ráno vyválíme těsto na tajarin a naplníme agnolotti. Před večeří rozpálíme uhlíky. Na rošt pak jde pstruh, celer nebo zelenina, kterou zrovna má smysl péct.</p>
+        <p>Lístek držíme krátký. Dýně z něj odejde, až ji vystřídá další sezóna. Hnědé máslo se šalvějí si na stole obvykle najde místo.</p>
+      </div>
+      <figure class="kitchen-photo">
+        <!-- INTERIOR -->
+        <figcaption class="caption">Ilustrační pohled do restaurace</figcaption>
+      </figure>
+    </section>
+
+    <section class="gallery section-space" id="galerie" tabindex="-1" aria-labelledby="galerie-nadpis">
+      <div class="shell">
+        <div class="gallery-heading">
+          <h2 id="galerie-nadpis">U stolu a&nbsp;v&nbsp;kuchyni</h2>
+          <p class="caption">Ilustrační fotografie</p>
+        </div>
+        <ul class="gallery-grid" role="list">
+          <!-- GALLERY -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="visit section-space" id="navsteva" tabindex="-1" aria-labelledby="navsteva-nadpis">
+      <div class="shell visit-layout">
+        <div class="visit-copy">
+          <h2 id="navsteva-nadpis">Na večeři</h2>
+          <p>Večerní restaurace v Brně. V ukázce si můžete vybrat den, čas a počet hostů.</p>
+          <a class="button" href="#navsteva" data-booking>Vyzkoušet rezervaci <span class="arrow" aria-hidden="true">→</span></a>
+          <p class="caption">Fiktivní podnik. Formulář nevytváří rezervace.</p>
+          <noscript><p class="caption">Pro otevření ukázky rezervace povolte JavaScript.</p></noscript>
+        </div>
+        <div class="visit-hours">
+          <h3>Ukázková otevírací doba</h3>
+          <dl class="hours-list">
+            <!-- HOURS -->
+          </dl>
+        </div>
+        <p class="visit-location">Brno · fiktivní lokalita</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <p>Lume Basso je fiktivní restaurace. Web vytvořilo MoraWeb.</p>
+      <a class="inline-link" href="#nahoru">Zpět nahoru <span class="arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="dialog booking-dialog" id="rezervace" aria-labelledby="rezervace-nadpis">
+    <header class="dialog-header">
+      <h2 id="rezervace-nadpis" tabindex="-1" autofocus>Ukázka rezervace</h2>
+      <button type="button" class="close-button" data-close aria-label="Zavřít ukázku rezervace"><span class="close-icon" aria-hidden="true"></span></button>
+    </header>
+    <p class="dialog-intro">Zkoušíte demonstrační formulář. Údaje zůstávají na této stránce a rezervace se nevytvoří.</p>
+    <form id="booking-form" method="dialog" novalidate>
+      <div class="booking-fields">
+        <div class="field">
+          <label for="guests">Počet hostů</label>
+          <select id="guests" required aria-describedby="guests-error">
+            <option value="">Vyberte počet</option>
+            <option value="1">1 host</option>
+            <option value="2">2 hosté</option>
+            <option value="3">3 hosté</option>
+            <option value="4">4 hosté</option>
+            <option value="5">5 hostů</option>
+            <option value="6">6 hostů</option>
+          </select>
+          <p id="guests-error" class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="date">Datum</label>
+          <input id="date" type="date" required aria-describedby="date-hint date-error">
+          <p id="date-hint" class="field-hint">Dnešek až 30 dní dopředu.</p>
+          <p id="date-error" class="field-error" aria-live="polite"></p>
+        </div>
+        <div class="field time-field">
+          <label for="time">Ukázkový čas</label>
+          <select id="time" required disabled aria-describedby="time-hint time-error">
+            <option value="">Vyberte čas</option>
+          </select>
+          <p id="time-hint" class="field-hint">Časy se zobrazí po výběru dne.</p>
+          <p id="time-error" class="field-error" aria-live="polite"></p>
+        </div>
+      </div>
+      <button class="button" type="submit">Potvrdit ukázku <span class="arrow" aria-hidden="true">→</span></button>
+    </form>
+    <div id="booking-confirmation" hidden>
+      <h3 tabindex="-1">Shrnutí výběru</h3>
+      <dl class="receipt">
+        <div><dt>Datum</dt><dd id="confirmed-date"></dd></div>
+        <div><dt>Čas</dt><dd id="confirmed-time"></dd></div>
+        <div><dt>Počet hostů</dt><dd id="confirmed-guests"></dd></div>
+      </dl>
+      <p>Ukázka dokončena. Žádná rezervace nevznikla a nic se neodeslalo.</p>
+      <div class="dialog-actions">
+        <button class="button" type="button" data-close>Zavřít</button>
+        <button class="inline-link" type="button" id="booking-edit">Upravit výběr</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="dialog lightbox" id="fotografie" aria-labelledby="fotografie-nadpis">
+    <header class="dialog-header">
+      <h2 id="fotografie-nadpis" tabindex="-1" autofocus>Ilustrační fotografie</h2>
+      <button type="button" class="close-button" data-close aria-label="Zavřít fotografii"><span class="close-icon" aria-hidden="true"></span></button>
+    </header>
+    <div class="lightbox-frame">
+      <p id="lightbox-error" hidden>Fotografii se nepodařilo načíst.</p>
+    </div>
+    <p class="lightbox-caption" aria-live="polite" aria-atomic="true">
+      <span id="lightbox-caption"></span><span id="lightbox-count"></span>
+    </p>
+    <div class="lightbox-controls">
+      <button type="button" id="lightbox-prev" class="inline-link"><span class="arrow" aria-hidden="true">←</span> Předchozí</button>
+      <button type="button" id="lightbox-next" class="inline-link">Další <span class="arrow" aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

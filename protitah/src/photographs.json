@@ -1,0 +1,10 @@
+{
+  "hero": { "name": "Příprava na trénink", "alt": "Dospělá návštěvnice se připravuje na trénink u lavice ve světlé silové zóně" },
+  "strength": { "name": "Silová zóna", "alt": "Stojany, lavice a jednoručky pod vysokými okny s volným průchodem", "intro": "Stojany, lavice, jednoručky a kladky. Mezi stanovišti zůstává místo na přípravu i bezpečný průchod." },
+  "cardio": { "name": "Kondiční zóna", "alt": "Veslařský trenažér, airbike a volná část gumové podlahy", "intro": "Vesla, airbiky a volná plocha pro trénink s vlastní vahou nebo pomůckami." },
+  "class": { "name": "Sál pro skupinové lekce", "zone": "Sál", "alt": "Dospělí účastníci skupinové lekce v prosvětleném sále", "intro": "Vyhrazený prostor pro skupinové lekce s lektorem. V rozvrhu vždy najdeš délku a stručný popis." },
+  "plates": { "name": "Kotouče a nakládací osa", "alt": "Detail matných kotoučů a kovové osy v bočním světle" },
+  "dumbbell": { "name": "Trénink s jednoručkami", "alt": "Dospělý návštěvník odpočívá na lavici s jednoručkami u těla" },
+  "entry": { "name": "Vstupní prostor", "alt": "Modré skříňky a jednoduchá světlá lavice ve vstupní části" },
+  "floor": { "name": "Sál před lekcí", "alt": "Volná podlaha sálu s podložkami a drobnými pomůckami" }
+}

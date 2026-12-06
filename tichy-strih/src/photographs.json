@@ -1,0 +1,32 @@
+{
+  "hero": {
+    "file": "hero",
+    "alt": "Žena s tmavě hnědým mikádem v denním světle"
+  },
+  "gallery": [
+    {
+      "file": "bob",
+      "caption": "Mikádo s čistou linií",
+      "alt": "Hnědé mikádo s přesným střihem k čelisti v poloprofilu"
+    },
+    {
+      "file": "light",
+      "caption": "Jemné prosvětlení",
+      "alt": "Detail jemných karamelových pramenů v hnědých vlasech"
+    },
+    {
+      "file": "waves",
+      "caption": "Vrstvy pro vlnité vlasy",
+      "alt": "Tmavé přirozeně vlnité vlasy po ramena s viditelnými vrstvami"
+    },
+    {
+      "file": "short",
+      "caption": "Krátký střih s texturou",
+      "alt": "Krátký tmavý střih s volnými prameny a jemně zúženou šíjí z boku"
+    }
+  ],
+  "salon": {
+    "file": "salon",
+    "alt": "Světlý interiér salonu se dvěma křesly, zrcadly a dřevěnou pracovní deskou"
+  }
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "zacatek",
+    "name": "Na začátek",
+    "dishes": [
+      { "id": "focaccia", "name": "Focaccia s rozmarýnem", "description": "Teplý chléb, olivový olej a vločková sůl.", "price": 95 },
+      { "id": "burrata", "name": "Burrata s pečenou dýní", "description": "Dýně, dýňová semínka a šalvějový olej.", "price": 285 },
+      { "id": "vitello", "name": "Vitello tonnato", "description": "Tenké plátky telecího, tuňáková omáčka a kapary.", "price": 325 }
+    ]
+  },
+  {
+    "id": "testoviny",
+    "name": "Těstoviny",
+    "dishes": [
+      { "id": "tajarin", "name": "Tajarin s lískovými ořechy", "description": "Tenké vaječné těstoviny, hnědé máslo a šalvěj.", "price": 345 },
+      { "id": "agnolotti", "name": "Agnolotti s ricottou", "description": "Plněné těstoviny s pečenou dýní a máslem.", "price": 365 },
+      { "id": "pappardelle", "name": "Pappardelle s hovězím ragú", "description": "Široké těstoviny, pomalu dušené hovězí a parmazán.", "price": 395 }
+    ]
+  },
+  {
+    "id": "ohen",
+    "name": "Od ohně",
+    "dishes": [
+      { "id": "pstruh", "name": "Pstruh na uhlících", "description": "Pstruh, pečený fenykl a citronové máslo.", "price": 495 },
+      { "id": "licka", "name": "Telecí líčka s polentou", "description": "Pomalu dušená líčka, polenta a gremolata.", "price": 545 },
+      { "id": "celer", "name": "Celer z uhlíků", "description": "Pečený celer, fazolové pyré a lískové ořechy.", "price": 385 }
+    ]
+  },
+  {
+    "id": "dezerty",
+    "name": "Dezerty",
+    "dishes": [
+      { "id": "panna-cotta", "name": "Panna cotta s pečenou hruškou", "description": "Vanilka, pečená hruška a lískooříšková drobenka.", "price": 175 },
+      { "id": "dort", "name": "Čokoládový dort bez mouky", "description": "Hořká čokoláda, zakysaná smetana a vločková sůl.", "price": 195 },
+      { "id": "sorbet", "name": "Citronový sorbet", "description": "Citron, olivový olej a kandovaná kůra.", "price": 145 }
+    ]
+  }
+]

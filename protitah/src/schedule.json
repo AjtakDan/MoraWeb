@@ -1,0 +1,21 @@
+{
+  "hours": [
+    { "days": ["po", "ut", "st", "ct", "pa"], "label": "Pondělí až pátek", "open": "06:00", "close": "22:00" },
+    { "days": ["so", "ne"], "label": "Sobota a neděle", "open": "08:00", "close": "20:00" }
+  ],
+  "classes": {
+    "zaklady": { "name": "Základy síly", "duration": 45, "description": "Úvod do práce s volnými vahami a základních pohybů v tempu skupiny." },
+    "kruh": { "name": "Kondiční kruh", "duration": 45, "description": "Střídání krátkých úseků na stanovištích s jednoduchými pomůckami." },
+    "mobilita": { "name": "Mobilita", "duration": 40, "description": "Klidnější lekce s vedenými cviky a prací s rozsahem pohybu." },
+    "skupina": { "name": "Síla v malých skupinách", "duration": 55, "description": "Trénink s činkami a jednoručkami pod vedením lektora." }
+  },
+  "days": [
+    { "id": "po", "label": "Po", "name": "Pondělí", "slots": [["17:30", "zaklady"], ["18:30", "mobilita"]] },
+    { "id": "ut", "label": "Út", "name": "Úterý", "slots": [["07:00", "kruh"], ["18:00", "skupina"]] },
+    { "id": "st", "label": "St", "name": "Středa", "slots": [["17:30", "kruh"]] },
+    { "id": "ct", "label": "Čt", "name": "Čtvrtek", "slots": [["07:00", "mobilita"], ["18:00", "zaklady"]] },
+    { "id": "pa", "label": "Pá", "name": "Pátek", "slots": [["17:00", "skupina"]] },
+    { "id": "so", "label": "So", "name": "Sobota", "slots": [["09:30", "kruh"], ["10:30", "mobilita"]] },
+    { "id": "ne", "label": "Ne", "name": "Neděle", "slots": [] }
+  ]
+}

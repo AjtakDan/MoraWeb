@@ -1,0 +1,130 @@
+[
+  {
+    "id": "lume-basso",
+    "name": "Lume Basso",
+    "field": "Restaurace",
+    "description": "V jídelním lístku lze filtrovat chody a pak si vyzkoušet rezervaci stolu.",
+    "source": "../lume-basso/dist",
+    "url": "ukazky/lume-basso/",
+    "previews": {
+      "desktop": {
+        "widths": [
+          640,
+          1000,
+          1600,
+          2400,
+          3200
+        ],
+        "height": 1378,
+        "alt": "Lume Basso – fotografie těstovin a výřez jídelního lístku",
+        "stem": "portfolio-desktop"
+      },
+      "mobil": {
+        "widths": [
+          390,
+          780,
+          1170
+        ],
+        "height": 2532,
+        "alt": "Lume Basso – úvodní stránka na telefonu",
+        "stem": "portfolio-mobil"
+      }
+    }
+  },
+  {
+    "id": "tichy-strih",
+    "name": "Tichý střih",
+    "field": "Kadeřnictví",
+    "description": "Ceník vede k výběru konkrétní služby v ukázce rezervace salonu.",
+    "source": "../tichy-strih/dist",
+    "url": "ukazky/tichy-strih/",
+    "previews": {
+      "desktop": {
+        "widths": [
+          640,
+          1000,
+          1600,
+          2400,
+          3200
+        ],
+        "height": 2889,
+        "alt": "Tichý střih – portrét v úvodu salonu a ceník služeb",
+        "stem": "portfolio-desktop"
+      },
+      "mobil": {
+        "widths": [
+          390,
+          780,
+          1170
+        ],
+        "height": 2532,
+        "alt": "Tichý střih – úvodní stránka na telefonu",
+        "stem": "portfolio-mobil"
+      }
+    }
+  },
+  {
+    "id": "letokres",
+    "name": "Letokres",
+    "field": "Zakázkové truhlářství",
+    "description": "Vybraný návrh kuchyně nebo vestavby lze z katalogu přenést do ukázkové poptávky.",
+    "source": "../letokres/dist",
+    "url": "ukazky/letokres/",
+    "previews": {
+      "desktop": {
+        "widths": [
+          640,
+          1000,
+          1600,
+          2400,
+          3200
+        ],
+        "height": 2489,
+        "alt": "Letokres – dubové vestavby a katalog kuchyní",
+        "stem": "portfolio-desktop"
+      },
+      "mobil": {
+        "widths": [
+          390,
+          780,
+          1170
+        ],
+        "height": 2532,
+        "alt": "Letokres – úvodní stránka na telefonu",
+        "stem": "portfolio-mobil"
+      }
+    }
+  },
+  {
+    "id": "protitah",
+    "name": "PROTITAH",
+    "field": "Fitness centrum",
+    "description": "Ukázka zahrnuje porovnání členství, týdenní rozvrh a výběr plánu.",
+    "source": "../protitah/dist",
+    "url": "ukazky/protitah/",
+    "previews": {
+      "desktop": {
+        "widths": [
+          640,
+          1000,
+          1600,
+          2400,
+          3200
+        ],
+        "height": 1316,
+        "alt": "PROTITAH – modrý úvod se silovou zónou",
+        "stem": "portfolio-desktop"
+      },
+      "mobil": {
+        "widths": [
+          390,
+          780,
+          1170
+        ],
+        "height": 2532,
+        "alt": "PROTITAH – úvodní stránka na telefonu",
+        "stem": "portfolio-mobil"
+      }
+    }
+  }
+]

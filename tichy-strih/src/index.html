@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tichý střih — ukázkový web kadeřnictví | MoraWeb</title>
+  <meta name="description" content="Demonstrační web kadeřnictví Tichý střih od MoraWeb. Prohlédněte si služby, orientační ceník a galerii a vyzkoušejte výběr služby.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F6F1E9">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Tichý střih">
+  <meta property="og:title" content="Tichý střih — ukázkový web kadeřnictví | MoraWeb">
+  <meta property="og:description" content="Demonstrační web kadeřnictví Tichý střih od MoraWeb. Prohlédněte si služby, orientační ceník a galerii a vyzkoušejte výběr služby.">
+  <meta name="twitter:card" content="summary">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="nahoru" tabindex="-1">
+  <a class="skip-link" href="#obsah">Přeskočit na hlavní obsah</a>
+  <div class="demo-strip">
+    <span>Demonstrační web<span class="demo-credit"> MoraWeb</span></span>
+    <a class="portfolio-return" data-portfolio-return hidden href="../../#tichy-strih">← Zpět do portfolia MoraWeb</a>
+  </div>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <a class="wordmark" href="#nahoru">Tichý střih</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="hlavni-navigace" hidden>
+        Menu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="hlavni-navigace" aria-label="Hlavní navigace">
+        <a href="#sluzby">Služby a ceny</a>
+        <a href="#galerie">Galerie</a>
+        <a href="#salon">O salonu</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="text-action nav-booking" href="#kontakt" data-booking>Vybrat službu <span class="arrow" aria-hidden="true">→</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah" tabindex="-1">
+    <section class="shell hero" aria-labelledby="uvod">
+      <div class="hero-copy">
+        <p class="hero-label">Kadeřnický salon v Praze</p>
+        <h1 id="uvod">Střih, který funguje i&nbsp;doma.</h1>
+        <p class="hero-description">Přesné střihy a přirozené barvení. Při konzultaci probereme, jak se vaše vlasy chovají a kolik času jim chcete ráno věnovat.</p>
+        <div class="hero-actions">
+          <a class="button" href="#kontakt" data-booking>Vybrat službu <span class="arrow" aria-hidden="true">→</span></a>
+          <a class="inline-link" href="#sluzby">Prohlédnout ceník</a>
+        </div>
+      </div>
+      <div class="hero-photo">
+        <!-- HERO -->
+      </div>
+    </section>
+
+    <section class="services section-space" id="sluzby" tabindex="-1" aria-labelledby="sluzby-nadpis">
+      <div class="shell">
+        <div class="section-heading">
+          <h2 id="sluzby-nadpis">Služby a&nbsp;ceny</h2>
+          <p>Časy jsou orientační. U barvení se konečná cena odvíjí od délky a hustoty vlasů.</p>
+        </div>
+        <ul class="service-list" role="list">
+          <!-- SERVICES -->
+        </ul>
+        <p class="caption service-note">Ceny a časy jsou součástí ukázkového konceptu.</p>
+      </div>
+    </section>
+
+    <section class="gallery section-space" id="galerie" tabindex="-1" aria-labelledby="galerie-nadpis">
+      <div class="shell">
+        <div class="section-heading gallery-heading">
+          <h2 id="galerie-nadpis">Střih, barva a&nbsp;textura</h2>
+          <div>
+            <p>Čtyři směry, které vystihují rukopis salonu.</p>
+            <p class="caption">Ilustrační inspirace</p>
+          </div>
+        </div>
+        <ul class="gallery-grid" role="list">
+          <!-- GALLERY -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="about section-space" id="salon" tabindex="-1" aria-labelledby="salon-nadpis">
+      <div class="shell about-layout">
+        <div class="about-copy">
+          <h2 id="salon-nadpis">Jak probíhá návštěva</h2>
+          <p>Nejdřív se podíváme, jak vlasy přirozeně padají. Řeknete nám, co vám na současném střihu sedí a co doma nejčastěji řešíte. Podle toho se domluvíme na délce, tvaru nebo odstínu.</p>
+          <p>Před mytím si potvrdíme postup, cenu a čas. Na konci vám ukážeme, jak si střih upravit doma.</p>
+        </div>
+        <figure class="salon-photo">
+          <!-- SALON -->
+          <figcaption class="caption">Ilustrační vizualizace salonu</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="contact" id="kontakt" tabindex="-1" aria-labelledby="kontakt-nadpis">
+      <div class="shell contact-layout">
+        <h2 id="kontakt-nadpis">Kontakt a&nbsp;rezervace</h2>
+        <div>
+          <p>Tichý střih je fiktivní salon pro portfolio MoraWeb. Výběr služby si můžete vyzkoušet v ukázce rezervace.</p>
+          <a class="button button-light" href="#kontakt" data-booking>Vyzkoušet rezervaci <span class="arrow" aria-hidden="true">→</span></a>
+          <noscript><p>Pro otevření ukázky rezervace povolte JavaScript.</p></noscript>
+          <p class="caption location">Praha · fiktivní lokalita</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="shell footer-layout">
+      <p>Tichý střih · demonstrační web MoraWeb<br><span class="caption">Fiktivní salon</span></p>
+      <a class="inline-link" href="#nahoru">Zpět nahoru <span aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog class="dialog booking-dialog" id="rezervace" aria-labelledby="rezervace-nadpis">
+    <div class="dialog-header">
+      <h2 id="rezervace-nadpis" tabindex="-1" autofocus>Ukázka rezervace</h2>
+      <button type="button" class="icon-button" data-close aria-label="Zavřít ukázku rezervace"><span class="close-icon" aria-hidden="true"></span></button>
+    </div>
+    <form id="booking-form" method="dialog">
+      <p class="booking-intro">Tichý střih je fiktivní salon. Vyberte si službu a vyzkoušejte si, jak by rezervace začala.</p>
+      <fieldset aria-describedby="booking-error">
+        <legend>Služby</legend>
+        <!-- BOOKING_OPTIONS -->
+      </fieldset>
+      <p class="booking-error" id="booking-error" role="alert"></p>
+      <p class="booking-selection" id="booking-selection" role="status"></p>
+      <button type="submit" class="button">Potvrdit výběr <span class="arrow" aria-hidden="true">→</span></button>
+    </form>
+    <div id="booking-confirmation" hidden>
+      <h3 tabindex="-1">Hotovo, vybrali jste službu</h3>
+      <dl class="confirmation-summary">
+        <div><dt>Služba</dt><dd id="confirmed-name"></dd></div>
+        <div><dt>Délka</dt><dd id="confirmed-duration"></dd></div>
+        <div><dt>Cena</dt><dd id="confirmed-price"></dd></div>
+      </dl>
+      <p>Toto je ukázka. Nevznikla rezervace a žádné údaje se neodeslaly.</p>
+      <div class="confirmation-actions">
+        <button type="button" class="button" data-close>Zavřít</button>
+        <button type="button" class="inline-link" id="booking-edit">Upravit výběr</button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog class="dialog lightbox" id="fotografie" aria-labelledby="fotografie-nadpis">
+    <div class="dialog-header">
+      <h2 id="fotografie-nadpis" tabindex="-1" autofocus>Ilustrační inspirace</h2>
+      <button type="button" class="icon-button" data-close aria-label="Zavřít fotografii"><span class="close-icon" aria-hidden="true"></span></button>
+    </div>
+    <div class="lightbox-frame">
+      <p id="lightbox-error" hidden>Fotografii se nepodařilo načíst.</p>
+    </div>
+    <p class="lightbox-caption" aria-live="polite" aria-atomic="true">
+      <span id="lightbox-caption"></span><span id="lightbox-count"></span>
+    </p>
+    <div class="lightbox-controls">
+      <button type="button" class="text-action" id="lightbox-prev"><span class="arrow" aria-hidden="true">←</span> Předchozí</button>
+      <button type="button" class="text-action" id="lightbox-next">Další <span class="arrow" aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

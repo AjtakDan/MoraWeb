@@ -1,0 +1,12 @@
+{
+  "name": "moraweb",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "start": "npm run build && npm run preview",
+    "preview": "npm --prefix moraweb run preview",
+    "test": "npm --prefix lume-basso test"
+  }
+}

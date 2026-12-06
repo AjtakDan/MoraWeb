@@ -1,0 +1,65 @@
+[
+  {
+    "id": "kuchyne",
+    "label": "Kuchyně",
+    "requestLabel": "Kuchyně",
+    "projects": [
+      {
+        "id": "pod-oknem",
+        "name": "Kuchyně pod oknem",
+        "material": "Dubová dýha, světlá kompaktní deska",
+        "description": "Pracovní plocha pod oknem má denní světlo a zůstává volná díky hlubokým zásuvkám. Vysoké skříně jsou na boční stěně.",
+        "alt": "Kuchyně s dubovými dvířky a světlou pracovní plochou pod širokým oknem"
+      },
+      {
+        "id": "ostruvek",
+        "name": "Zelený ostrůvek",
+        "material": "Matný lak, dubová dýha",
+        "description": "Ostrůvek přidává místo na přípravu jídla. Zaoblený roh na straně průchodu uvolňuje cestu mezi kuchyní a jídelním stolem.",
+        "alt": "Matně zelený ostrůvek se zaoblenou dubovou bočnicí a průchodem k vysokým skříním"
+      }
+    ]
+  },
+  {
+    "id": "vestavby",
+    "label": "Vestavby",
+    "requestLabel": "Vestavěný nábytek",
+    "projects": [
+      {
+        "id": "sikmina",
+        "name": "Skříň pod šikminou",
+        "material": "Lakovaná MDF v odstínu omítky",
+        "description": "V nejvyšší části je prostor na zavěšení oblečení. Níže jsou zásuvky, jejichž obsah zůstává dostupný i pod nízkým stropem.",
+        "alt": "Světlá vestavěná skříň s postupně klesajícími dvířky pod podkrovní šikminou"
+      },
+      {
+        "id": "predsin",
+        "name": "Předsíň s lavicí",
+        "material": "Dubový masiv, lakovaná MDF",
+        "description": "Lavice slouží k obouvání. Boty mají místo pod sedákem a každodenní věci se vejdou do skříně hned u dveří.",
+        "alt": "Úzká předsíň s dubovou lavicí, prostorem na boty a uzavřenými skříněmi"
+      }
+    ]
+  },
+  {
+    "id": "interiery",
+    "label": "Interiéry",
+    "requestLabel": "Vybavení interiéru",
+    "projects": [
+      {
+        "id": "knihovna",
+        "name": "Knihovna kolem dveří",
+        "material": "Dubová dýha, černě lakované detaily",
+        "description": "Police využívají stěnu po obou stranách dveří i nad nimi. Dole jsou uzavřené skříňky na věci, které nemusí být na očích.",
+        "alt": "Dubová knihovna s otevřenými policemi nad dveřmi a uzavřenými skříňkami u podlahy"
+      },
+      {
+        "id": "pracovni-nika",
+        "name": "Pracovní kout v nice",
+        "material": "Březová překližka, linoleum",
+        "description": "Deska vyplňuje celou šířku výklenku. Kabely vede průchodka dozadu a nad stolem zbývá místo na mělké police.",
+        "alt": "Pracovní deska v mělké nice s policemi a volným místem pro židli"
+      }
+    ]
+  }
+]

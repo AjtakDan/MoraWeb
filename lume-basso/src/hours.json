@@ -1,0 +1,6 @@
+[
+  { "days": [1, 2], "name": "Pondělí a úterý", "open": null, "close": null },
+  { "days": [3, 4], "name": "Středa a čtvrtek", "open": "17:30", "close": "22:00" },
+  { "days": [5, 6], "name": "Pátek a sobota", "open": "17:30", "close": "23:00" },
+  { "days": [0], "name": "Neděle", "open": "17:30", "close": "21:30" }
+]

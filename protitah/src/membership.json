@@ -1,0 +1,27 @@
+{
+  "periods": [
+    { "id": "1", "label": "1 měsíc", "priceLabel": "Celkem za 1 měsíc" },
+    { "id": "3", "label": "3 měsíce", "priceLabel": "Celkem za 3 měsíce" }
+  ],
+  "plans": [
+    {
+      "id": "volny",
+      "name": "Volný trénink",
+      "prices": { "1": 990, "3": 2790 },
+      "classes": "Skupinové lekce mimo plán."
+    },
+    {
+      "id": "lekce",
+      "name": "Trénink + lekce",
+      "prices": { "1": 1290, "3": 3690 },
+      "classes": "Až 4 skupinové lekce za každý měsíc členství."
+    },
+    {
+      "id": "plny",
+      "name": "Plný přístup",
+      "prices": { "1": 1590, "3": 4490 },
+      "classes": "Skupinové lekce bez měsíčního limitu, podle kapacity sálu."
+    }
+  ],
+  "training": "Vstup do silové a kondiční zóny během otevírací doby."
+}

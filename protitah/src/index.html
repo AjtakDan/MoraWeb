@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PROTITAH — ukázkový web fitness centra | MoraWeb</title>
+  <meta name="description" content="Demonstrační web fitness centra PROTITAH od MoraWeb. Prohlédni si členství, tréninkové zóny a ukázkový rozvrh lekcí.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F2F1EB">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="PROTITAH">
+  <meta property="og:title" content="PROTITAH — ukázkový web fitness centra | MoraWeb">
+  <meta property="og:description" content="Demonstrační web fitness centra PROTITAH od MoraWeb. Prohlédni si členství, tréninkové zóny a ukázkový rozvrh lekcí.">
+  <meta property="og:image" content="<!-- SHARE_IMAGE -->">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Ilustrační pohled do silové zóny PROTITAHU">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/barlowcondensed-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/barlowcondensed-800-latin-ext.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./fonts.css">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="nahoru" tabindex="-1">
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <div class="brand">
+        <a class="wordmark" href="#nahoru" aria-label="PROTITAH, zpět na začátek"><span class="brand-mark" aria-hidden="true"></span>PROTITAH</a>
+        <p>Demonstrační projekt<span class="demo-credit"> MoraWeb</span>
+          <a class="portfolio-return" data-portfolio-return hidden href="../../#protitah">← Zpět do portfolia MoraWeb</a>
+        </p>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>Menu <span class="menu-icon" aria-hidden="true"></span></button>
+      <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+        <a href="#clenstvi">Členství</a>
+        <a href="#prostory">Prostory</a>
+        <a href="#rozvrh">Rozvrh</a>
+        <a href="#faq">FAQ</a>
+        <a href="#kontakt">Kontakt</a>
+        <a class="button button-outline" href="#clenstvi">Vybrat členství <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah" tabindex="-1">
+    <section class="hero" aria-labelledby="uvod">
+      <div class="shell hero-layout">
+        <div class="hero-copy">
+          <p class="hero-label">Fitness centrum · Plzeň</p>
+          <h1 id="uvod">Trénuj<br>po svém.</h1>
+          <p class="hero-description">Volné váhy, prostor na kondici a skupinové lekce pod jednou střechou. Přijď na vlastní trénink nebo si vyber lekci z rozvrhu.</p>
+          <div class="hero-actions">
+            <a class="button button-signal" href="#clenstvi">Vybrat členství <span class="arrow" aria-hidden="true">↗</span></a>
+            <a class="inline-link" href="#rozvrh">Zobrazit rozvrh <span class="arrow" aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <!-- HERO -->
+      </div>
+    </section>
+
+    <nav class="shell quick-nav" aria-label="Rychlé odkazy">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <a href="#clenstvi">Členství</a><a href="#prostory">Tréninkové zóny</a><a href="#rozvrh">Lekce</a>
+    </nav>
+
+    <section class="membership section-space" aria-labelledby="clenstvi">
+      <div class="shell">
+        <div class="section-head pricing-head">
+          <div>
+            <h2 id="clenstvi" tabindex="-1">Vyber si členství</h2>
+            <p>Rozhodni se, jestli chceš chodit na vlastní trénink, přidat občasnou lekci, nebo mít lekce v ceně.</p>
+          </div>
+          <fieldset class="period-control" hidden>
+            <legend>Období pro všechny plány</legend>
+            <div class="period-options">
+              <!-- PERIODS -->
+            </div>
+          </fieldset>
+        </div>
+        <p class="sr-only" id="pricing-status" role="status" aria-atomic="true"></p>
+        <div class="plans">
+          <!-- PLANS -->
+        </div>
+        <p class="caption pricing-note">Ceny jsou ukázkové. Výběr plánu nezahajuje členství ani platbu.</p>
+      </div>
+    </section>
+
+    <section class="zones section-space" aria-labelledby="prostory">
+      <div class="shell">
+        <div class="section-head"><h2 id="prostory" tabindex="-1">Jak se u nás trénuje</h2></div>
+        <div class="zones-grid">
+          <!-- ZONES -->
+        </div>
+      </div>
+    </section>
+
+    <section class="schedule dark section-space" aria-labelledby="rozvrh">
+      <div class="shell">
+        <div class="section-head">
+          <h2 id="rozvrh" tabindex="-1">Rozvrh lekcí</h2>
+          <p>Ukázkový týden. Lekce ani místa se přes tento web nerezervují.</p>
+        </div>
+        <div class="day-filters" role="group" aria-label="Den v rozvrhu" hidden>
+          <!-- DAY_FILTERS -->
+        </div>
+        <p class="sr-only" id="schedule-status" role="status" aria-atomic="true"></p>
+        <div class="days" id="tyden">
+          <!-- SCHEDULE -->
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section-space" aria-labelledby="galerie">
+      <div class="shell">
+        <div class="section-head gallery-head">
+          <h2 id="galerie" tabindex="-1">Uvnitř PROTITAHU</h2>
+          <p class="caption">Ilustrační fotografie</p>
+        </div>
+        <ul class="gallery-grid" role="list">
+          <!-- GALLERY -->
+        </ul>
+      </div>
+    </section>
+
+    <section class="faq section-space" aria-labelledby="faq">
+      <div class="shell faq-layout">
+        <h2 id="faq" tabindex="-1">Než přijdeš poprvé</h2>
+        <div class="faq-list">
+          <details><summary>Můžu přijít, když s tréninkem začínám?</summary><p>Ano. Pro první návštěvu si můžeš projít tréninkové zóny nebo v rozvrhu vyhledat lekci Základy síly.</p></details>
+          <details><summary>Co si vzít s sebou?</summary><p>Pohodlné oblečení, čisté boty do sálu, ručník a láhev na vodu.</p></details>
+          <details><summary>Jsou lekce v ceně členství?</summary><p>Plán Trénink + lekce zahrnuje až čtyři lekce za měsíc. U Plného přístupu měsíční limit není. V obou případech záleží na kapacitě sálu.</p></details>
+          <details><summary>Stačí vyplnit formulář a můžu přijít?</summary><p>Formulář na tomto webu slouží jen k vyzkoušení výběru členství. Žádné členství neaktivuje.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <div class="ending dark section-space">
+      <div class="shell ending-layout">
+        <section aria-labelledby="kontakt">
+          <h2 id="kontakt" tabindex="-1">Kdy můžeš přijít</h2>
+          <p class="location">Plzeň · fiktivní lokalita</p>
+          <h3 class="hours-title">Ukázková otevírací doba</h3>
+          <dl class="hours">
+            <!-- HOURS -->
+          </dl>
+          <a class="inline-link" href="#formular">Přejít k ukázkovému formuláři <span class="arrow" aria-hidden="true">↗</span></a>
+        </section>
+
+        <section class="form-panel" aria-labelledby="formular">
+          <h2 id="formular" tabindex="-1">Vyzkoušej si výběr členství</h2>
+          <p id="demo-notice">Toto je ukázka. Údaje zůstávají na stránce, nic se neodesílá a členství nevznikne.</p>
+          <p id="form-fallback">Pro výběr členství v ukázce povol JavaScript.</p>
+
+          <form id="membership-form" method="dialog" novalidate autocomplete="off" aria-describedby="demo-notice" hidden>
+            <fieldset disabled>
+              <legend class="sr-only">Volby členství</legend>
+              <div class="field-pair">
+                <div class="field">
+                  <label for="request-plan">Členství <span>(povinné)</span></label>
+                  <select id="request-plan" required aria-describedby="plan-error">
+                    <option value="">Vyber plán</option>
+                    <!-- PLAN_OPTIONS -->
+                  </select>
+                  <p class="field-error" id="plan-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="request-period">Období <span>(povinné)</span></label>
+                  <select id="request-period" required aria-describedby="period-error">
+                    <!-- PERIOD_OPTIONS -->
+                  </select>
+                  <p class="field-error" id="period-error" aria-live="polite"></p>
+                </div>
+              </div>
+              <div class="field">
+                <label for="interest">Co tě zajímá <span>(volitelné)</span></label>
+                <select id="interest">
+                  <option value="">Vyber možnost</option>
+                  <option>Vlastní trénink</option>
+                  <option>Skupinové lekce</option>
+                  <option>Obojí</option>
+                </select>
+              </div>
+              <div class="form-total" aria-live="polite" aria-atomic="true">
+                <span>Celková ukázková cena</span><strong id="form-price">Vyber plán</strong>
+              </div>
+              <button class="button" type="submit">Zobrazit souhrn <span class="arrow" aria-hidden="true">→</span></button>
+            </fieldset>
+          </form>
+
+          <section id="membership-summary" aria-labelledby="summary-heading" hidden>
+            <h3 id="summary-heading" tabindex="-1">Souhrn výběru</h3>
+            <p>Ukázka dokončena. Nevzniklo členství, platba ani odeslaná žádost.</p>
+            <dl class="receipt">
+              <div><dt>Členství</dt><dd id="summary-plan"></dd></div>
+              <div><dt>Období</dt><dd id="summary-period"></dd></div>
+              <div><dt>Celková cena</dt><dd id="summary-price"></dd></div>
+              <div id="summary-interest-row" hidden><dt>Zájem</dt><dd id="summary-interest"></dd></div>
+            </dl>
+            <div class="summary-actions">
+              <button class="button" id="edit-selection" type="button">Upravit výběr</button>
+              <button class="inline-link" id="reset-selection" type="button">Vymazat ukázku</button>
+            </div>
+          </section>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer dark">
+    <div class="shell footer-layout">
+      <p>PROTITAH je fiktivní fitness centrum. Web vytvořilo MoraWeb.</p>
+      <a class="inline-link" href="#nahoru">Zpět nahoru <span class="arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog id="photo-dialog" class="photo-dialog" aria-labelledby="photo-heading">
+    <header class="dialog-header">
+      <h2 id="photo-heading" tabindex="-1" autofocus>Ilustrační fotografie</h2>
+      <button type="button" class="close-button" id="close-photo" aria-label="Zavřít fotografii"><span class="close-icon" aria-hidden="true"></span></button>
+    </header>
+    <div class="dialog-photo">
+      <p id="photo-error" hidden>Fotografii se nepodařilo načíst.</p>
+    </div>
+    <p class="dialog-caption" aria-live="polite" aria-atomic="true"><span id="photo-caption"></span><span id="photo-count"></span></p>
+    <div class="gallery-controls">
+      <button type="button" class="inline-link" id="previous-photo"><span class="arrow" aria-hidden="true">←</span> Předchozí</button>
+      <button type="button" class="inline-link" id="next-photo">Další <span class="arrow" aria-hidden="true">→</span></button>
+    </div>
+  </dialog>
+</body>
+</html>

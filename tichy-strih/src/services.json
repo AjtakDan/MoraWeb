@@ -1,0 +1,37 @@
+[
+  {
+    "id": "strih-a-foukana",
+    "name": "Střih a foukaná",
+    "description": "Konzultace, mytí, střih a foukaná podle toho, jak vlasy běžně nosíte.",
+    "duration": "75 min",
+    "price": "1 490 Kč"
+  },
+  {
+    "id": "kratky-strih",
+    "name": "Krátký střih",
+    "description": "Úprava tvaru krátkých vlasů včetně mytí a závěrečného stylingu.",
+    "duration": "45 min",
+    "price": "990 Kč"
+  },
+  {
+    "id": "barveni-odrostu",
+    "name": "Barvení odrostu",
+    "description": "Sjednocení odrostu se stávajícím odstínem, včetně mytí a foukané.",
+    "duration": "120 min",
+    "price": "od 2 190 Kč"
+  },
+  {
+    "id": "tonovani-a-lesk",
+    "name": "Tónování a lesk",
+    "description": "Úprava odstínu a oživení lesku po předchozím barvení nebo zesvětlení.",
+    "duration": "90 min",
+    "price": "od 1 690 Kč"
+  },
+  {
+    "id": "jemne-prosvetleni",
+    "name": "Jemné prosvětlení",
+    "description": "Jemnější přechody mezi odstíny a tónování podle výchozí barvy.",
+    "duration": "180–240 min",
+    "price": "od 3 490 Kč"
+  }
+]

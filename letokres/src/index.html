@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Letokres — zakázkové truhlářství | Ukázka MoraWeb</title>
+  <meta name="description" content="Demonstrační web zakázkového truhlářství Letokres od MoraWeb. Prohlédněte si návrhy kuchyní a vestaveb a vyzkoušejte poptávku.">
+  <meta name="robots" content="noindex, follow">
+  <meta name="theme-color" content="#F2EEE3">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="cs_CZ">
+  <meta property="og:site_name" content="Letokres">
+  <meta property="og:title" content="Letokres — zakázkové truhlářství | Ukázka MoraWeb">
+  <meta property="og:description" content="Demonstrační web zakázkového truhlářství Letokres od MoraWeb. Prohlédněte si návrhy kuchyní a vestaveb a vyzkoušejte poptávku.">
+  <meta property="og:image" content="<!-- SHARE_IMAGE -->">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Dubový kuchyňský ostrůvek a tmavě zelená vestavba">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="./assets/fonts/bricolage.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="./assets/fonts/source-sans-3.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body id="nahoru" tabindex="-1">
+  <a class="skip-link" href="#obsah">Přeskočit na obsah</a>
+  <header class="site-header">
+    <div class="shell header-layout">
+      <div class="brand">
+        <a class="wordmark" href="#nahoru" aria-label="Letokres, zpět na začátek">LETOKRES</a>
+        <p>Demonstrační projekt<span class="demo-credit"> MoraWeb</span>
+          <a class="portfolio-return" data-portfolio-return hidden href="../../#letokres">← Zpět do portfolia MoraWeb</a>
+        </p>
+      </div>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        Menu <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Hlavní navigace">
+        <a href="#navrhy">Návrhy</a>
+        <a href="#sluzby">Služby</a>
+        <a href="#proces">Jak pracujeme</a>
+        <a class="button button-outline" href="#poptavka">Popsat zakázku <span class="arrow" aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="obsah" tabindex="-1">
+    <section class="shell hero" aria-labelledby="uvod">
+      <div class="hero-panel dark">
+        <p class="hero-label">Zakázkové truhlářství · Vysočina</p>
+        <h1 id="uvod">Nábytek, <span class="hero-phrase">který sedne</span> prostoru.</h1>
+        <p class="hero-description">Navrhujeme a vyrábíme kuchyně, vestavby a nábytek na míru. Od prvního zaměření po osazení posledních dvířek.</p>
+        <div class="hero-actions">
+          <a class="button button-light" href="#poptavka">Popsat zakázku <span class="arrow" aria-hidden="true">↗</span></a>
+          <a class="inline-link" href="#navrhy">Prohlédnout návrhy <span class="arrow" aria-hidden="true">↓</span></a>
+        </div>
+      </div>
+      <figure class="hero-media">
+        <!-- HERO -->
+        <figcaption class="caption">Dub a matný zelený lak · ukázková vizualizace</figcaption>
+      </figure>
+    </section>
+
+    <section class="catalogue section-space" aria-labelledby="navrhy">
+      <div class="shell">
+        <div class="section-intro">
+          <h2 id="navrhy" tabindex="-1">Ukázkové návrhy</h2>
+          <p>Šest návrhů pro šest různých prostorů. U každého najdete materiál a detail, který pomáhá při každodenním používání.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Kategorie ukázkových návrhů" hidden>
+          <!-- FILTERS -->
+        </div>
+        <p class="sr-only" id="catalogue-status" aria-live="polite" aria-atomic="true"></p>
+        <div class="project-grid" id="projekty">
+          <!-- PROJECTS -->
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-space" aria-labelledby="sluzby">
+      <div class="shell services-layout">
+        <h2 id="sluzby" tabindex="-1">Co vyrábíme</h2>
+        <ul class="service-list" role="list">
+          <li>
+            <h3>Kuchyně na míru</h3>
+            <p>Rozvržení pracovní plochy, spotřebičů a úložných míst řešíme společně s výběrem materiálu.</p>
+          </li>
+          <li>
+            <h3>Vestavěný nábytek</h3>
+            <p>Skříně, šatny a předsíně navrhujeme podle skutečných rozměrů, včetně nik, šikmin a nerovných stěn.</p>
+          </li>
+          <li>
+            <h3>Vybavení interiérů</h3>
+            <p>Knihovny, pracovní kouty a další nábytek, který má zapadnout do prostoru i do každodenního provozu.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="process section-space" aria-labelledby="proces">
+      <div class="shell">
+        <h2 id="proces" tabindex="-1">Od zaměření po montáž</h2>
+        <ol class="steps" role="list">
+          <li>
+            <span class="step-number" aria-hidden="true">01</span>
+            <div>
+              <h3>První domluva</h3>
+              <p>Popíšete prostor a co v něm potřebujete změnit. Pomůžou přibližné rozměry nebo jednoduchý náčrt.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">02</span>
+            <div>
+              <h3>Zaměření a návrh</h3>
+              <p>Prostor přeměříme. Domluvíme rozvržení, materiál, povrch a způsob otevírání. Před výrobou si potvrdíme výsledný návrh, cenu a termín.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">03</span>
+            <div>
+              <h3>Výroba v dílně</h3>
+              <p>Podle potvrzených rozměrů připravíme díly, zkontrolujeme napojení a osadíme kování.</p>
+            </div>
+          </li>
+          <li>
+            <span class="step-number" aria-hidden="true">04</span>
+            <div>
+              <h3>Montáž na místě</h3>
+              <p>Nábytek usadíme, seřídíme dvířka a zásuvky a vysvětlíme, jak se starat o povrch.</p>
+            </div>
+          </li>
+        </ol>
+        <figure class="workshop">
+          <div class="workshop-photo">
+            <!-- WORKSHOP -->
+          </div>
+          <figcaption>
+            <span class="caption">Ilustrační pohled do dílny</span>
+            <span>Kresba dřeva, hrany a spoje rozhodují o tom, jak celek vypadá zblízka.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section class="inquiry section-space dark" aria-labelledby="poptavka">
+      <div class="shell inquiry-layout">
+        <div class="inquiry-copy">
+          <h2 id="poptavka" tabindex="-1">Co potřebujete vyrobit?</h2>
+          <p>Pro první představu stačí typ nábytku, přibližné rozměry a krátký popis. Přesné zaměření přijde až po domluvě.</p>
+          <p class="location">Vysočina · fiktivní dílna</p>
+        </div>
+
+        <div class="form-panel">
+          <p id="demo-notice" class="form-notice">Ukázková poptávka. Údaje zůstávají na stránce a nikam se neodesílají.</p>
+          <p id="form-fallback">Pro vyplnění této ukázky povolte JavaScript.</p>
+
+          <form id="inquiry-form" method="dialog" novalidate autocomplete="off" aria-describedby="demo-notice" hidden>
+            <fieldset disabled>
+              <legend class="sr-only">Údaje o zakázce</legend>
+              <div class="field">
+                <label for="request-type">Typ zakázky <span>(povinné)</span></label>
+                <select id="request-type" required aria-describedby="type-error">
+                  <option value="">Vyberte typ</option>
+                  <!-- REQUEST_TYPES -->
+                </select>
+                <p id="type-error" class="field-error" aria-live="polite"></p>
+              </div>
+
+              <div class="inspiration" id="inspiration" hidden>
+                <p>Inspirace: <span id="inspiration-name"></span></p>
+                <button class="inline-link" id="remove-inspiration" type="button">Odebrat inspiraci</button>
+              </div>
+              <p class="sr-only" id="inspiration-status" aria-live="polite"></p>
+
+              <div class="form-pair">
+                <div class="field">
+                  <label for="dimensions">Přibližné rozměry</label>
+                  <input id="dimensions" type="text" maxlength="80" placeholder="šířka 240 cm, výška 255 cm" aria-describedby="dimensions-error">
+                  <p id="dimensions-error" class="field-error" aria-live="polite"></p>
+                </div>
+                <div class="field">
+                  <label for="request-stage">V jaké fázi jste</label>
+                  <select id="request-stage">
+                    <option value="">Vyberte fázi</option>
+                    <option>Zatím zvažuji možnosti</option>
+                    <option>Mám rozměry nebo návrh</option>
+                    <option>Potřebuji připravit výrobu</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="description">Co potřebujete <span>(povinné)</span></label>
+                <textarea id="description" rows="4" required aria-describedby="description-help description-error"></textarea>
+                <p class="field-hint" id="description-help">Použijte ukázkový popis bez kontaktních nebo osobních údajů. Napište 10 až 600 znaků.</p>
+                <p id="description-error" class="field-error" aria-live="polite"></p>
+              </div>
+              <button class="button" type="submit">Zobrazit souhrn poptávky <span class="arrow" aria-hidden="true">→</span></button>
+            </fieldset>
+          </form>
+
+          <section id="inquiry-summary" aria-labelledby="summary-heading" hidden>
+            <h3 id="summary-heading" tabindex="-1">Souhrn poptávky</h3>
+            <p class="summary-notice">Ukázka dokončena. Žádná poptávka se neodeslala.</p>
+            <dl class="summary-list">
+              <div><dt>Typ zakázky</dt><dd id="summary-type"></dd></div>
+              <div id="summary-dimensions-row" hidden><dt>Přibližné rozměry</dt><dd id="summary-dimensions"></dd></div>
+              <div id="summary-stage-row" hidden><dt>V jaké fázi jste</dt><dd id="summary-stage"></dd></div>
+              <div id="summary-inspiration-row" hidden><dt>Inspirace</dt><dd id="summary-inspiration"></dd></div>
+              <div class="summary-description"><dt>Co potřebujete</dt><dd id="summary-description"></dd></div>
+            </dl>
+            <div class="summary-actions">
+              <button class="button" id="edit-inquiry" type="button">Upravit poptávku</button>
+              <button class="inline-link" id="reset-inquiry" type="button">Vymazat ukázku</button>
+            </div>
+          </section>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer dark">
+    <div class="shell footer-layout">
+      <p>Letokres je fiktivní truhlářství. Demonstrační web vytvořilo MoraWeb.</p>
+      <a class="inline-link" href="#nahoru">Zpět nahoru <span class="arrow" aria-hidden="true">↑</span></a>
+    </div>
+  </footer>
+
+  <dialog id="project-detail" class="detail" aria-labelledby="detail-label detail-heading">
+    <header class="detail-header">
+      <div>
+        <p id="detail-label" class="caption">Ukázkový návrh</p>
+        <h2 id="detail-heading" tabindex="-1" autofocus></h2>
+      </div>
+      <button type="button" class="close-button" id="close-detail" aria-label="Zavřít návrh"><span class="close-icon" aria-hidden="true"></span></button>
+    </header>
+    <div class="detail-photo">
+      <p id="image-error" hidden>Fotografii se nepodařilo načíst.</p>
+    </div>
+    <div class="detail-body">
+      <div>
+        <p id="detail-material" class="detail-material"></p>
+        <p id="detail-description"></p>
+      </div>
+      <a class="button" id="inquire-from-detail" href="#poptavka">Popsat podobnou zakázku <span class="arrow" aria-hidden="true">↗</span></a>
+    </div>
+  </dialog>
+</body>
+</html>

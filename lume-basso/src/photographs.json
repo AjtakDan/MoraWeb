@@ -1,0 +1,9 @@
+{
+  "hero": { "file": "hero", "alt": "Ořechový stůl s těstovinami v modrém talíři, focacciou a sklenicí vody" },
+  "tajarin": { "file": "tajarin", "dish": "tajarin", "alt": "Hnízdo tenkých vaječných těstovin s lískovými ořechy a šalvějí na modrém talíři" },
+  "veal": { "file": "licka", "dish": "licka", "alt": "Dušené telecí líčko na polentě s tmavou omáčkou a gremolatou" },
+  "dessert": { "file": "panna-cotta", "dish": "panna-cotta", "alt": "Vanilková panna cotta s pečenou hruškou a oříškovou drobenkou" },
+  "interior": { "file": "sal", "caption": "Pohled do sálu", "alt": "Úzký sál s večerním osvětlením, modrými stěnami a otevřenou kuchyní v pozadí" },
+  "kitchen": { "file": "kuchyne", "caption": "Příprava čerstvých těstovin", "alt": "Ruce krájejí čerstvé těsto na pomoučené dřevěné desce" },
+  "table": { "file": "stul", "caption": "Stůl pro dva", "alt": "Prostřený stůl pro dva s modrou keramikou, lněnými ubrousky a rozsvícenou lampou" }
+}
